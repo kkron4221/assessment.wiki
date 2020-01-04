@@ -6,4 +6,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[こちら](https://github.com/kkron4221/assessment/wiki/Results)
+[こちら](Results)
